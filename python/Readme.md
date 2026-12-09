@@ -51,6 +51,10 @@ uv sync # ensure virtual env matches uv.lock
 uv run myproject
 uv run pytest tests/
 uv build
+uv version
+uv version --bump major
+uv version --bump minor
+uv version --bump patch
 uv publish
 
 # update (if installed with the standalone installer)

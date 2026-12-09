@@ -46,6 +46,12 @@ deactivate
 uv init myproject
 cd myproject
 uv add black # adds to project dependencies (and the .venv)
+# use a project (don't need to explicitly activate a venv)
+uv sync # ensure virtual env matches uv.lock
+uv run myproject
+uv run pytest tests/
+uv build
+uv publish
 
 # update (if installed with the standalone installer)
 uv self update

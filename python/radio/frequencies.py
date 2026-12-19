@@ -1,0 +1,16 @@
+# frequencies.py
+
+def pmr_chan_to_hz(n):
+  return 445993750 + n*12500
+
+def cbuk_chan_to_hz(n):
+  return 27591250 + n*10000
+
+
+if __name__ == '__main__':
+  print(pmr_chan_to_hz(1))
+  print(pmr_chan_to_hz(16))
+  print(cbuk_chan_to_hz(1))
+  print(cbuk_chan_to_hz(40))
+
+

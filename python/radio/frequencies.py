@@ -10,9 +10,10 @@ def cbuk_chan_to_hz(n):
 
 
 if __name__ == '__main__':
-  print(pmr_chan_to_hz(1))
-  print(pmr_chan_to_hz(16))
-  print(cbuk_chan_to_hz(1))
-  print(cbuk_chan_to_hz(40))
+  print([pmr_chan_to_hz(i) for i in range(1,17)])
+  print([cbuk_chan_to_hz(i) for i in range(1, 41)])
+
+
+
 
 
